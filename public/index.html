@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>blog CRUD app</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>blog CRUD app</h1>
+
+    <form id="blogForm">
+      <input type="text" id="title" placeholder="Blog title" required />
+      <textarea id="body" placeholder="Blog content" required></textarea>
+      <input type="text" id="author" placeholder="Author (optional)" />
+      <button type="submit">add blog</button>
+    </form>
+
+    <h2>All Blogs</h2>
+    <div id="blogs"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
